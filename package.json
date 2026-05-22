@@ -1,0 +1,22 @@
+{
+  "name": "portfolio-mgmt",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "review:sample": "PORTFOLIO_AGENT_MODE=mock tsx src/examples/runSampleReview.ts",
+    "review:sample:openai": "PORTFOLIO_AGENT_MODE=openai tsx src/examples/runSampleReview.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@openai/agents": "^0.2.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.29",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}
